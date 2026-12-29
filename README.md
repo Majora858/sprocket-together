@@ -14,7 +14,7 @@ Up to 8 players. Made for Sprocket 0.2.57.2.
 1. Download the ZIP from [Releases](../../releases).
 2. In Steam, right-click Sprocket > Manage > Browse local files.
 3. Extract everything into that folder, so that `winhttp.dll` and `BepInEx` are next to `Sprocket.exe`.
-4. Start the game. The first start takes a few minutes and needs internet.
+4. Start the game. The first start takes a few minutes and needs internet becouse its downloading dotnet and BepInEx.
 
 Everyone needs the mod and the same game version. To remove it, delete `BepInEx`, `dotnet`, `winhttp.dll`,
 `doorstop_config.ini` and `.doorstop_version`.
@@ -33,7 +33,7 @@ In the shared editor you work on the host's tank, and everyone saves their own c
 ## Known issues
 
 - Steam invites are new and not yet confirmed to work between two different Steam accounts. Please open an issue if they
-  fail, with the message from the mod's window and `BepInEx/LogOutput.log`. The log can contain player names, so have a look before you post it.
+  fail, with the message from the mod's window and `BepInEx/LogOutput.log`. The log can contain player names, so have a look before you post it. This would help me allot!
 - Other people's changes in the editor clear your undo history.
 - There is no cheat protection. Each game decides about its own tank, so play with people you trust.
 - A game update can break the mod.
