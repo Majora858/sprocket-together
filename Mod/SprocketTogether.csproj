@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>SprocketTogether</AssemblyName>
+    <RootNamespace>SprocketTogether</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\Core\*.cs" LinkBase="Core" />
+    <Compile Include="..\Steam\*.cs" LinkBase="Steam" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="..\lib\steam\Steamworks.NET.dll" Private="false" />
+    <Reference Include="$(GameDir)\BepInEx\core\*.dll" Private="false" />
+    <Reference Include="$(GameDir)\BepInEx\interop\*.dll" Private="false" />
+  </ItemGroup>
+</Project>

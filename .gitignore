@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+*.user
+
+# Steamworks.NET.dll and steam_api64.dll, see README
+lib/

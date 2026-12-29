@@ -1,0 +1,16 @@
+<Project>
+  <PropertyGroup>
+    <Version>0.2.1</Version>
+    <GameDir Condition="'$(GameDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Sprocket</GameDir>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <DebugType>embedded</DebugType>
+    <CheckEolTargetFramework>false</CheckEolTargetFramework>
+    <NuGetAudit>false</NuGetAudit>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <!-- no local paths in the DLLs -->
+    <PathMap>$(MSBuildThisFileDirectory)=/SprocketTogether/</PathMap>
+  </PropertyGroup>
+</Project>
